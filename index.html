@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elliptical Pool Tangents</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="applet" aria-label="Elliptical pool table applet">
+    <aside class="controls" aria-label="Applet controls">
+      <label class="check-control">
+        <input id="adjustTable" type="checkbox">
+        <span>Adjust table</span>
+      </label>
+      <label class="check-control">
+        <input id="adjustTarget" type="checkbox">
+        <span>Adjust target</span>
+      </label>
+      <label class="check-control">
+        <input id="moveBall" type="checkbox">
+        <span>Move ball</span>
+      </label>
+      <label class="check-control">
+        <input id="adjustDirection" type="checkbox">
+        <span>Adjust direction</span>
+      </label>
+      <label class="check-control">
+        <input id="showFocus" type="checkbox">
+        <span>Show focus</span>
+      </label>
+      <label class="check-control">
+        <input id="showPath" type="checkbox">
+        <span>Show path</span>
+      </label>
+      <label class="check-control">
+        <input id="showTangent" type="checkbox">
+        <span>Show tangent</span>
+      </label>
+      <label class="check-control">
+        <input id="showNormal" type="checkbox">
+        <span>Show normal</span>
+      </label>
+      <div class="button-row">
+        <button id="shootButton" type="button">Shoot</button>
+        <button id="resetButton" type="button">Reset</button>
+      </div>
+    </aside>
+    <section class="scene-wrap">
+      <canvas id="scene" aria-label="Elliptical pool table"></canvas>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
